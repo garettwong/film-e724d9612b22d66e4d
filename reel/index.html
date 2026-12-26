@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#0c1015">
+<title>26 順天 · 丹尼士巨龍組裝 | GW AI Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f4f1e6;background:#0c1015;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Microsoft JhengHei",sans-serif;min-height:100svh;display:grid;place-items:center}main{width:min(100%,640px);padding:max(16px,env(safe-area-inset-top)) 0 max(24px,env(safe-area-inset-bottom))}header,footer,nav,.strip{padding:0 clamp(16px,3.8vw,30px)}header,.strip,nav,.flag{display:flex;align-items:center;justify-content:space-between;gap:12px}.strip{font-size:12px;letter-spacing:1.6px;color:#a8b0ba;text-transform:uppercase}.strip b{color:#f1e8d9}.strip span{font-variant-numeric:tabular-nums}.flag{justify-content:flex-start;gap:14px}header{margin:20px 0 18px}h1{font-size:clamp(22px,4.5vw,34px);line-height:1.24;margin:0 0 2px;letter-spacing:.01em}.number{font-weight:800;font-size:32px;line-height:1;color:#ffe7a3;background:#23211e;border:1px solid #a09379;border-radius:7px;padding:8px 11px;font-variant-numeric:tabular-nums}small{color:#c7ccd2;font-size:13px}video{width:100%;height:auto;aspect-ratio:4/5;display:block;background:#000000;max-height:72svh;object-fit:contain}nav{margin:18px 0 23px;gap:9px}button,a{appearance:none;font:inherit;background:none;border:1px solid #44505d;border-radius:26px;color:inherit;line-height:44px;text-decoration:none;cursor:pointer;text-align:center;flex:1;font-size:14px;font-weight:600}#save{background:#f1e3c6;color:#111720;border-color:transparent;flex:1.22}footer{color:#a9b4be;font-size:13px}p{margin:9px 0 0}footer b{font-weight:600;color:#f5efdf}#fallback[hidden]{display:none}#fallback{color:#ffc776;display:block;margin:0 15px 15px}@media(orientation:landscape) and (max-height:550px){main{padding:0}header,.strip{display:none}video{max-height:100svh}}
+</style>
+<main><div class="strip"><b>GW AI Studio</b><span>01:00　·　4:5</span></div>
+<header><div class="flag"><div class="number">26</div><div><h1>三門巨龍</h1><small>往順天　·　Dennis Dragon 3N156</small></div></div></header>
+<video id="film" controls playsinline preload="metadata" poster="poster.jpg" src="DragonIG-WIP.mp4" aria-label="三門巨龍，六十秒組裝預告"></video>
+<a hidden id="fallback" href="DragonIG-WIP.mp4">直接開啟影片</a>
+<nav><button id="full">全螢幕</button><a id="direct-film" href="DragonIG-WIP.mp4">直接播放</a><a id="save" download="DragonIG-WIP.mp4" href="DragonIG-WIP.mp4">下載 1080p</a></nav>
+<footer><b>由兩條底盤大樑砌到「順天」路線牌</b><p>睇吓三條車軸、司機位同兩層座椅點樣裝上去。最後留意大燈下面嗰對黃燈。</p><p>GW AI Studio 獨立製作嘅非官方 3D 重現。車身標記用嚟呈現實車外觀，並無意表示獲九巴或車廠認可或贊助。部分內部構造及組裝次序為推算。</p></footer></main>
+<script>
+const v=document.getElementById('film'),mp4=v.getAttribute('src');if(v.canPlayType('application/vnd.apple.mpegurl'))v.src='wip/stream.m3u8';
+v.addEventListener('error',()=>{if(v.src.includes('m3u8')){v.src=mp4;v.load()}else document.getElementById('fallback').hidden=false});
+document.getElementById('full').onclick=()=>{v.play().catch(()=>{});if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();else if(v.requestFullscreen)v.requestFullscreen().catch(()=>{})};
+</script></html>
