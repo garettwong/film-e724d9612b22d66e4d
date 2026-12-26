@@ -8,12 +8,12 @@
 </style>
 <main><div class="strip"><b>GW AI Studio</b><span>01:00　·　4:5</span></div>
 <header><div class="flag"><div class="number">26</div><div><h1>三門巨龍</h1><small>往順天　·　Dennis Dragon 3N156</small></div></div></header>
-<video id="film" controls playsinline preload="metadata" poster="poster17.jpg" src="DragonIG17-WIP.mp4" aria-label="三門巨龍，六十秒組裝預告"></video>
-<a hidden id="fallback" href="DragonIG17-WIP.mp4">直接開啟影片</a>
-<nav><button id="full">全螢幕</button><a id="direct-film" href="DragonIG17-WIP.mp4">直接播放</a><a id="save" download="DragonIG17-WIP.mp4" href="DragonIG17-WIP.mp4">下載 1080p</a></nav>
-<footer><b>26 往順天 · 三門巨龍組裝</b><p>睇吓三條車軸、司機位同兩層座椅點樣裝上去。最後留意大燈下面嗰對黃燈。</p><p>GW AI Studio 獨立製作嘅非官方 3D 重現。車身標記用嚟呈現實車外觀，並無意表示獲九巴或車廠認可或贊助。部分內部構造及組裝次序為推算。</p></footer></main>
+<video id="film" controls playsinline preload="metadata" poster="poster18.jpg" src="DragonIG18-WIP.mp4" aria-label="三門巨龍，六十秒組裝預告"></video>
+<a hidden id="fallback" href="DragonIG18-WIP.mp4">直接開啟影片</a>
+<nav><button id="full">全螢幕</button><a id="direct-film" href="DragonIG18-WIP.mp4">直接播放</a><a id="save" download="DragonIG18-WIP.mp4" href="DragonIG18-WIP.mp4">下載 1080p</a></nav>
+<footer><b>26 往順天 · 三門巨龍組裝</b><p>留意司機位旁邊嘅滅火筒、錢箱、走廊檢修蓋，同埋落車門旁邊嘅凸鏡。</p><p>GW AI Studio 獨立製作嘅非官方 3D 重現。車身標記用嚟呈現實車外觀，並無意表示獲九巴或車廠認可或贊助。車廂部分細節參考修復後嘅 3N24，並非 3N156 原裝內籠嘅完整紀錄。內部構造及組裝次序部分按資料推算。</p></footer></main>
 <script>
-const v=document.getElementById('film'),mp4=v.getAttribute('src');if(v.canPlayType('application/vnd.apple.mpegurl'))v.src='wip/stream17.m3u8';
+const v=document.getElementById('film'),mp4=v.getAttribute('src');if(v.canPlayType('application/vnd.apple.mpegurl'))v.src='wip/stream18.m3u8';
 v.addEventListener('error',()=>{if(v.src.includes('m3u8')){v.src=mp4;v.load()}else document.getElementById('fallback').hidden=false});
 document.getElementById('full').onclick=()=>{v.play().catch(()=>{});if(v.webkitEnterFullscreen)v.webkitEnterFullscreen();else if(v.requestFullscreen)v.requestFullscreen().catch(()=>{})};
 </script></html>
